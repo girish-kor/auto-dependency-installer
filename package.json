@@ -150,7 +150,7 @@
     "@types/mocha": "^10.0.10",
     "@types/node": "^20.17.30",
     "@types/vscode": "^1.75.0",
-    "@vscode/test-cli": "^0.0.10",
+    "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^2.5.2",
     "eslint": "^9.24.0"
   },
